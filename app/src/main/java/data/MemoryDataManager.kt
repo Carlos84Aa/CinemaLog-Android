@@ -111,10 +111,7 @@ object MemoryDataManager : DataManager {
         return movies.size
     }
 
-    override fun clearAllMovies(): Boolean {
-        movies.clear()
-        return movies.isEmpty()
-    }
+
 
     override fun movieExists(movieId: String): Boolean {
         if (movieId.isBlank()) {

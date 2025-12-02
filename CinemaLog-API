@@ -1,0 +1,168 @@
+{
+	"info": {
+		"_postman_id": "10b3d1bc-a6be-4f56-be52-893f314b7512",
+		"name": "categories Api",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "45482149"
+	},
+	"item": [
+		{
+			"name": "GET All Movies",
+			"protocolProfileBehavior": {
+				"disableBodyPruning": true
+			},
+			"request": {
+				"method": "GET",
+				"header": [],
+				"body": {
+					"mode": "formdata",
+					"formdata": [
+						{
+							"key": "title",
+							"value": "",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "area",
+							"value": "",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "description",
+							"value": "",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "conclusions",
+							"value": "",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "recommendations",
+							"value": "",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "studentEmail",
+							"value": "",
+							"type": "text",
+							"disabled": true
+						},
+						{
+							"key": "captions",
+							"value": "",
+							"type": "text",
+							"disabled": true
+						}
+					]
+				},
+				"url": {
+					"raw": "https://692e430191e00bafccd34f69.mockapi.io/api/v1/movies",
+					"protocol": "https",
+					"host": [
+						"692e430191e00bafccd34f69",
+						"mockapi",
+						"io"
+					],
+					"path": [
+						"api",
+						"v1",
+						"movies"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "POST Create Movie",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"Inception\",\r\n  \"year\": 2010,\r\n  \"genre\": \"Science Fiction\",\r\n  \"director\": \"Christopher Nolan\",\r\n  \"rating\": 4.8,\r\n  \"synopsis\": \"A thief who steals corporate secrets through dream-sharing technology\",\r\n  \"posterUrl\": \"https://via.placeholder.com/300x450\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://692e430191e00bafccd34f69.mockapi.io/api/v1/movies",
+					"protocol": "https",
+					"host": [
+						"692e430191e00bafccd34f69",
+						"mockapi",
+						"io"
+					],
+					"path": [
+						"api",
+						"v1",
+						"movies"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "PUT Update Movie",
+			"request": {
+				"method": "PUT",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"title\": \"Inception - Updated\",\r\n  \"rating\": 5.0,\r\n  \"synopsis\": \"UPDATED: A mind-bending thriller about dreams within dreams\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "https://692e430191e00bafccd34f69.mockapi.io/api/v1/movies/51",
+					"protocol": "https",
+					"host": [
+						"692e430191e00bafccd34f69",
+						"mockapi",
+						"io"
+					],
+					"path": [
+						"api",
+						"v1",
+						"movies",
+						"51"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "DELETE Movie",
+			"request": {
+				"method": "DELETE",
+				"header": [],
+				"url": {
+					"raw": "https://692e430191e00bafccd34f69.mockapi.io/api/v1/movies/51",
+					"protocol": "https",
+					"host": [
+						"692e430191e00bafccd34f69",
+						"mockapi",
+						"io"
+					],
+					"path": [
+						"api",
+						"v1",
+						"movies",
+						"51"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}

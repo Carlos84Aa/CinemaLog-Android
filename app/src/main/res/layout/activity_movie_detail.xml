@@ -43,7 +43,7 @@
                     android:scaleType="centerCrop"
                     android:contentDescription="@string/content_desc_poster"
                     android:background="@android:color/white"
-                    android:src="@drawable/ic_movie_placeholder" />
+                    android:src="@android:drawable/ic_menu_gallery" /> />
 
             </RelativeLayout>
 
