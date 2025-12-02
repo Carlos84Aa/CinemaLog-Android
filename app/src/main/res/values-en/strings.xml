@@ -1,0 +1,153 @@
+<resources>
+    <!-- App Name -->
+    <string name="app_name">CinemaLog</string>
+
+    <!-- General -->
+    <string name="ok">OK</string>
+    <string name="cancel">Cancel</string>
+    <string name="save">Save</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="search">Search</string>
+    <string name="close">Close</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="back">Back</string>
+
+    <!-- Main Screen / Movie List -->
+    <string name="movie_list_title">My Movies</string>
+    <string name="search_movies">Search movies…</string>
+    <string name="add_movie">Add Movie</string>
+    <string name="no_movies_found">No movies found</string>
+    <string name="empty_catalog">Your catalog is empty. Add your first movie!</string>
+    <string name="total_movies">Total movies: %d</string>
+
+    <!-- Movie Details -->
+    <string name="movie_details">Movie Details</string>
+    <string name="title">Title</string>
+    <string name="year">Year</string>
+    <string name="genre">Genre</string>
+    <string name="director">Director</string>
+    <string name="rating">Rating</string>
+    <string name="synopsis">Synopsis</string>
+    <string name="poster">Poster</string>
+    <string name="date_added">Added on: %s</string>
+
+    <!-- Add/Edit Movie -->
+    <string name="add_new_movie">Add New Movie</string>
+    <string name="edit_movie">Edit Movie</string>
+    <string name="title_hint">Enter movie title</string>
+    <string name="year_hint">Enter year (e.g., 2024)</string>
+    <string name="director_hint">Enter director name</string>
+    <string name="synopsis_hint">Enter movie synopsis or description</string>
+    <string name="select_genre">Select genre</string>
+    <string name="select_poster">Select Poster</string>
+    <string name="add_poster">Add Poster</string>
+    <string name="change_poster">Change Poster</string>
+    <string name="camera_or_gallery">Camera or Gallery</string>
+
+    <!-- Genres -->
+    <string name="genre_action">Action</string>
+    <string name="genre_adventure">Adventure</string>
+    <string name="genre_animation">Animation</string>
+    <string name="genre_comedy">Comedy</string>
+    <string name="genre_documentary">Documentary</string>
+    <string name="genre_drama">Drama</string>
+    <string name="genre_fantasy">Fantasy</string>
+    <string name="genre_horror">Horror</string>
+    <string name="genre_mystery">Mystery</string>
+    <string name="genre_romance">Romance</string>
+    <string name="genre_scifi">Science Fiction</string>
+    <string name="genre_thriller">Thriller</string>
+    <string name="all_genres">All Genres</string>
+
+    <!-- Filters and Search -->
+    <string name="filter_by_genre">Filter by genre</string>
+    <string name="filter_by_year">Filter by year</string>
+    <string name="search_results">Search Results</string>
+    <string name="results_found">%d results found</string>
+    <string name="no_results">No results found</string>
+    <string name="clear_filters">Clear Filters</string>
+
+    <!-- Dialogs -->
+    <string name="delete_movie_title">Delete Movie</string>
+    <string name="delete_movie_message">Are you sure you want to delete \"%s\" from your catalog?</string>
+    <string name="delete_confirmation">This action cannot be undone.</string>
+    <string name="update_movie_title">Update Movie</string>
+    <string name="update_movie_message">Do you want to save the changes to \"%s\"?</string>
+    <string name="discard_changes">Discard Changes</string>
+    <string name="unsaved_changes">You have unsaved changes. Do you want to save them?</string>
+
+    <!-- Image Selection -->
+    <string name="choose_image_source">Choose Image Source</string>
+    <string name="take_photo">Take Photo</string>
+    <string name="choose_from_gallery">Choose from Gallery</string>
+    <string name="no_camera">No camera available</string>
+    <string name="no_gallery">No gallery app found</string>
+
+    <!-- Validation Messages -->
+    <string name="error_title_required">Title is required</string>
+    <string name="error_year_required">Year is required</string>
+    <string name="error_year_invalid">Invalid year. Must be between 1800 and 2100</string>
+    <string name="error_genre_required">Genre is required</string>
+    <string name="error_title_too_short">Title must have at least 1 character</string>
+    <string name="error_title_too_long">Title is too long (max 200 characters)</string>
+    <string name="error_invalid_data">Please check all required fields</string>
+    <string name="error_movie_exists">This movie already exists</string>
+
+    <!-- Success Messages -->
+    <string name="movie_added_success">Movie added successfully</string>
+    <string name="movie_updated_success">Movie updated successfully</string>
+    <string name="movie_deleted_success">Movie deleted successfully</string>
+    <string name="image_saved_success">Image saved successfully</string>
+
+    <!-- Error Messages -->
+    <string name="error_adding_movie">Error adding movie</string>
+    <string name="error_updating_movie">Error updating movie</string>
+    <string name="error_deleting_movie">Error deleting movie</string>
+    <string name="error_loading_image">Error loading image</string>
+    <string name="error_saving_image">Error saving image</string>
+    <string name="error_generic">An error occurred. Please try again.</string>
+    <string name="error_no_movie_found">Movie not found</string>
+
+    <!-- Required Field Indicator -->
+    <string name="required_field">* Required</string>
+    <string name="optional_field">Optional</string>
+
+    <!-- Menu Options -->
+    <string name="menu_search">Search</string>
+    <string name="menu_filter">Filter</string>
+    <string name="menu_sort">Sort</string>
+    <string name="menu_settings">Settings</string>
+    <string name="menu_about">About</string>
+
+    <!-- Sort Options -->
+    <string name="sort_by_title">Sort by Title</string>
+    <string name="sort_by_year">Sort by Year</string>
+    <string name="sort_by_rating">Sort by Rating</string>
+    <string name="sort_by_date_added">Sort by Date Added</string>
+
+    <!-- Empty States -->
+    <string name="empty_search">No movies match your search</string>
+    <string name="empty_filter">No movies found with selected filters</string>
+    <string name="try_different_search">Try a different search term</string>
+
+    <!-- Accessibility -->
+    <string name="content_desc_poster">Movie poster</string>
+    <string name="content_desc_rating">Movie rating</string>
+    <string name="content_desc_add_button">Add new movie button</string>
+    <string name="content_desc_edit_button">Edit movie button</string>
+    <string name="content_desc_delete_button">Delete movie button</string>
+    <string name="content_desc_back_button">Navigate back</string>
+    <string name="content_desc_search_icon">Search icon</string>
+
+    <!-- Placeholders -->
+    <string name="no_director">Director not specified</string>
+    <string name="no_synopsis">No synopsis available</string>
+    <string name="no_poster">No poster image</string>
+    <string name="no_rating">Not rated</string>
+
+    <!-- Loading -->
+    <string name="loading">Loading…</string>
+    <string name="please_wait">Please wait…</string>
+</resources>

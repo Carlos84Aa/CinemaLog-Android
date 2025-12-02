@@ -1,0 +1,153 @@
+<resources>
+    <!-- Nombre de la App -->
+    <string name="app_name">CinemaLog</string>
+
+    <!-- General -->
+    <string name="ok">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="save">Guardar</string>
+    <string name="delete">Eliminar</string>
+    <string name="edit">Editar</string>
+    <string name="search">Buscar</string>
+    <string name="close">Cerrar</string>
+    <string name="yes">Sí</string>
+    <string name="no">No</string>
+    <string name="back">Atrás</string>
+
+    <!-- Pantalla Principal / Lista de Películas -->
+    <string name="movie_list_title">Mis Películas</string>
+    <string name="search_movies">Buscar películas…</string>
+    <string name="add_movie">Agregar Película</string>
+    <string name="no_movies_found">No se encontraron películas</string>
+    <string name="empty_catalog">Tu catálogo está vacío. ¡Agrega tu primera película!</string>
+    <string name="total_movies">Total de películas: %d</string>
+
+    <!-- Detalles de Película -->
+    <string name="movie_details">Detalles de la Película</string>
+    <string name="title">Título</string>
+    <string name="year">Año</string>
+    <string name="genre">Género</string>
+    <string name="director">Director</string>
+    <string name="rating">Calificación</string>
+    <string name="synopsis">Sinopsis</string>
+    <string name="poster">Póster</string>
+    <string name="date_added">Agregada el: %s</string>
+
+    <!-- Agregar/Editar Película -->
+    <string name="add_new_movie">Agregar Nueva Película</string>
+    <string name="edit_movie">Editar Película</string>
+    <string name="title_hint">Ingresa el título de la película</string>
+    <string name="year_hint">Ingresa el año (ej: 2024)</string>
+    <string name="director_hint">Ingresa el nombre del director</string>
+    <string name="synopsis_hint">Ingresa la sinopsis o descripción</string>
+    <string name="select_genre">Seleccionar género</string>
+    <string name="select_poster">Seleccionar Póster</string>
+    <string name="add_poster">Agregar Póster</string>
+    <string name="change_poster">Cambiar Póster</string>
+    <string name="camera_or_gallery">Cámara o Galería</string>
+
+    <!-- Géneros -->
+    <string name="genre_action">Acción</string>
+    <string name="genre_adventure">Aventura</string>
+    <string name="genre_animation">Animación</string>
+    <string name="genre_comedy">Comedia</string>
+    <string name="genre_documentary">Documental</string>
+    <string name="genre_drama">Drama</string>
+    <string name="genre_fantasy">Fantasía</string>
+    <string name="genre_horror">Terror</string>
+    <string name="genre_mystery">Misterio</string>
+    <string name="genre_romance">Romance</string>
+    <string name="genre_scifi">Ciencia Ficción</string>
+    <string name="genre_thriller">Thriller</string>
+    <string name="all_genres">Todos los Géneros</string>
+
+    <!-- Filtros y Búsqueda -->
+    <string name="filter_by_genre">Filtrar por género</string>
+    <string name="filter_by_year">Filtrar por año</string>
+    <string name="search_results">Resultados de Búsqueda</string>
+    <string name="results_found">%d resultados encontrados</string>
+    <string name="no_results">No se encontraron resultados</string>
+    <string name="clear_filters">Limpiar Filtros</string>
+
+    <!-- Diálogos -->
+    <string name="delete_movie_title">Eliminar Película</string>
+    <string name="delete_movie_message">¿Estás seguro de que deseas eliminar \"%s\" de tu catálogo?</string>
+    <string name="delete_confirmation">Esta acción no se puede deshacer.</string>
+    <string name="update_movie_title">Actualizar Película</string>
+    <string name="update_movie_message">¿Deseas guardar los cambios en \"%s\"?</string>
+    <string name="discard_changes">Descartar Cambios</string>
+    <string name="unsaved_changes">Tienes cambios sin guardar. ¿Deseas guardarlos?</string>
+
+    <!-- Selección de Imagen -->
+    <string name="choose_image_source">Elegir Fuente de Imagen</string>
+    <string name="take_photo">Tomar Foto</string>
+    <string name="choose_from_gallery">Elegir de la Galería</string>
+    <string name="no_camera">No hay cámara disponible</string>
+    <string name="no_gallery">No se encontró aplicación de galería</string>
+
+    <!-- Mensajes de Validación -->
+    <string name="error_title_required">El título es requerido</string>
+    <string name="error_year_required">El año es requerido</string>
+    <string name="error_year_invalid">Año inválido. Debe estar entre 1800 y 2100</string>
+    <string name="error_genre_required">El género es requerido</string>
+    <string name="error_title_too_short">El título debe tener al menos 1 carácter</string>
+    <string name="error_title_too_long">El título es muy largo (máx 200 caracteres)</string>
+    <string name="error_invalid_data">Por favor verifica todos los campos requeridos</string>
+    <string name="error_movie_exists">Esta película ya existe</string>
+
+    <!-- Mensajes de Éxito -->
+    <string name="movie_added_success">Película agregada exitosamente</string>
+    <string name="movie_updated_success">Película actualizada exitosamente</string>
+    <string name="movie_deleted_success">Película eliminada exitosamente</string>
+    <string name="image_saved_success">Imagen guardada exitosamente</string>
+
+    <!-- Mensajes de Error -->
+    <string name="error_adding_movie">Error al agregar película</string>
+    <string name="error_updating_movie">Error al actualizar película</string>
+    <string name="error_deleting_movie">Error al eliminar película</string>
+    <string name="error_loading_image">Error al cargar imagen</string>
+    <string name="error_saving_image">Error al guardar imagen</string>
+    <string name="error_generic">Ocurrió un error. Por favor intenta de nuevo.</string>
+    <string name="error_no_movie_found">Película no encontrada</string>
+
+    <!-- Indicador de Campo Requerido -->
+    <string name="required_field">* Requerido</string>
+    <string name="optional_field">Opcional</string>
+
+    <!-- Opciones de Menú -->
+    <string name="menu_search">Buscar</string>
+    <string name="menu_filter">Filtrar</string>
+    <string name="menu_sort">Ordenar</string>
+    <string name="menu_settings">Configuración</string>
+    <string name="menu_about">Acerca de</string>
+
+    <!-- Opciones de Ordenamiento -->
+    <string name="sort_by_title">Ordenar por Título</string>
+    <string name="sort_by_year">Ordenar por Año</string>
+    <string name="sort_by_rating">Ordenar por Calificación</string>
+    <string name="sort_by_date_added">Ordenar por Fecha de Agregado</string>
+
+    <!-- Estados Vacíos -->
+    <string name="empty_search">Ninguna película coincide con tu búsqueda</string>
+    <string name="empty_filter">No se encontraron películas con los filtros seleccionados</string>
+    <string name="try_different_search">Intenta con un término de búsqueda diferente</string>
+
+    <!-- Accesibilidad -->
+    <string name="content_desc_poster">Póster de película</string>
+    <string name="content_desc_rating">Calificación de película</string>
+    <string name="content_desc_add_button">Botón agregar nueva película</string>
+    <string name="content_desc_edit_button">Botón editar película</string>
+    <string name="content_desc_delete_button">Botón eliminar película</string>
+    <string name="content_desc_back_button">Navegar atrás</string>
+    <string name="content_desc_search_icon">Ícono de búsqueda</string>
+
+    <!-- Marcadores de Posición -->
+    <string name="no_director">Director no especificado</string>
+    <string name="no_synopsis">Sin sinopsis disponible</string>
+    <string name="no_poster">Sin imagen de póster</string>
+    <string name="no_rating">Sin calificación</string>
+
+    <!-- Cargando -->
+    <string name="loading">Cargando…</string>
+    <string name="please_wait">Por favor espera…</string>
+</resources>
