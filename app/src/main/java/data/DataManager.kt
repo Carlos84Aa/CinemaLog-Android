@@ -91,11 +91,7 @@ interface DataManager {
      */
     fun getMovieCount(): Int
 
-    /**
-     * Clears all movies from the catalog
-     * @return true if cleared successfully, false otherwise
-     */
-    fun clearAllMovies(): Boolean
+
 
     /**
      * Checks if a movie exists by ID

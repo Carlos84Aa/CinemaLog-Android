@@ -1,7 +1,7 @@
 package com.example.cinemalog.controllers
 
 import com.example.cinemalog.data.DataManager
-import com.example.cinemalog.data.MemoryDataManager
+import com.example.cinemalog.data.ApiDataManager
 import com.example.cinemalog.entities.Movie
 
 /**
@@ -12,7 +12,7 @@ import com.example.cinemalog.entities.Movie
  */
 object MovieController {
 
-    private val dataManager: DataManager = MemoryDataManager
+    private val dataManager: DataManager = ApiDataManager
 
     /**
      * Creates and adds a new movie to the catalog
